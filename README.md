@@ -61,6 +61,18 @@ anlegen – danach meldet sich jeder mit eigenem Namen und Passwort an.
 - „← Zurück“ auf jeder Seite führt immer auf die zuletzt angesehene Seite.
 - Benutzer mit Rollen und Rechten, Materialbestellliste, Artikel und Preise, Posteingang.
 
+## Kopplung mit simplyDMS (optional, ab 0.18)
+
+Wer simplyDMS einsetzt, trägt unter *Admin → Einstellungen → simplyDMS* Adresse, API-Schlüssel und den Fingerabdruck
+des DMS-Zertifikats ein. Dann:
+
+- **Neuer Auftrag** zeigt die offenen DMS-Aufträge – *Übernehmen* legt Auftrag und Fahrzeug (mit Halter) an.
+- Beim **Abschließen** (oder mit *Jetzt an simplyDMS melden*) gehen km-Stand und die Arbeitszeiten der Aufgaben als
+  Positionen an den DMS-Auftrag, der danach „fertig“ ist.
+- **Artikel & Preise** lassen sich aus simplyDMS übernehmen.
+
+Ohne diese Einstellung arbeitet die Fahrzeugakte wie bisher allein.
+
 ## Drucken in die Fahrzeugakte
 
 Aus jedem Programm (DMS, Prüfprotokolle, Diagnoseberichte …) auf den Drucker **„Fahrzeugakte“** drucken – das Dokument

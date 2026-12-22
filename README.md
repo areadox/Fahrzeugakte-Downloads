@@ -61,7 +61,7 @@ anlegen – danach meldet sich jeder mit eigenem Namen und Passwort an.
 - **Auftrag drucken** mit allen Aufgaben, Diagnosekarten und Dokumenten (Fotos, PDFs als Anlagen) – alles einzeln auswählbar.
 - Dokumente aus dem Posteingang direkt an die passende Aufgabe im Auftrag (z.B. an die Diagnose) zuordnen.
 - „← Zurück“ auf jeder Seite führt immer auf die zuletzt angesehene Seite.
-- Benutzer mit Rollen und Rechten, Materialbestellliste, Artikel und Preise, Posteingang.
+- Benutzer mit Rollen und Rechten sowie Vor- und Nachname, Personalnummer und Telefon; Materialbestellliste, Artikel und Preise, Posteingang.
 
 ## Kopplung mit simplyDMS (optional, ab 0.18)
 

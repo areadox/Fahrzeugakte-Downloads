@@ -52,6 +52,8 @@ anlegen – danach meldet sich jeder mit eigenem Namen und Passwort an.
   Dauer, Fehlercodes), **Reparatur** (direkt aus der Diagnose, mit Probefahrt und „Fehlerspeicher gelöscht“),
   **Wartung/Inspektion** (Checkliste, nächster Service), **Dokument** und **Sonstiges**; Auftrag abschließen, wenn alles erledigt ist.
 - Bei Renault und Dacia im Auftrag zusätzlich **MCS-Code**, **Katalogfunktion** und **Garantie-Code** (auch im Druck und auf der Diagnosekarte).
+- **Garantie und Kulanz:** geführter Ablauf in sechs Phasen mit Checkliste, Belegen, Sperren und Fristen – was noch zu
+  erledigen ist, steht deutlich hervorgehoben in einem Kasten „Noch zu erledigen“ am Auftrag und auf jeder Phasenseite.
 - **HV-Freischaltprotokoll** für Elektro- und Hybridfahrzeuge: beim Anlegen des Auftrags auswählbar (E-Fahrzeuge werden erkannt),
   mit Prüfschritten, Messwerten, Wiederinbetriebnahme und Unterschriftsfeldern – einzeln oder mit dem Auftrag drucken.
 - **Diagnosekarte** zum Ausdrucken, bei Renault und Dacia zusätzlich die Renault „Allgemeine Diagnosekarte“;

@@ -69,7 +69,8 @@ Wer simplyDMS einsetzt, erzeugt dort unter *Admin → Programme* einen **Kopplun
 *Admin → Einstellungen → simplyDMS* ein – oder trägt Adresse, API-Schlüssel und Fingerabdruck des DMS-Zertifikats von
 Hand ein. simplyDMS kann die Fahrzeugakte auch direkt auf seinem Server installieren, dann ist sie schon gekoppelt. Gekoppelt
 übernimmt die Fahrzeugakte die **Benutzer aus simplyDMS** (Anmeldung mit dem simplyDMS-Passwort, lokale Benutzer bleiben
-als Notzugang) und lässt sich von dort **aktualisieren** (sofort oder nachts automatisch). Dann:
+als Notzugang; die Benutzerverwaltung samt Namen, Personalnummer, Telefon und E-Mail
+läuft dann ganz über simplyDMS) und lässt sich von dort **aktualisieren** (sofort oder nachts automatisch). Dann:
 
 - **Neuer Auftrag** zeigt die offenen DMS-Aufträge – *Übernehmen* legt Auftrag und Fahrzeug (mit Halter) an.
 - Beim **Abschließen** (oder mit *Jetzt an simplyDMS melden*) gehen km-Stand und die Arbeitszeiten der Aufgaben als

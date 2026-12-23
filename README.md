@@ -76,6 +76,8 @@ läuft dann ganz über simplyDMS) und lässt sich von dort **aktualisieren** (so
 - Beim **Abschließen** (oder mit *Jetzt an simplyDMS melden*) gehen km-Stand und die Arbeitszeiten der Aufgaben als
   Positionen an den DMS-Auftrag, der danach „fertig“ ist.
 - **Artikel & Preise** lassen sich aus simplyDMS übernehmen.
+- **Vorhandene Daten übergeben** (ab 0.19.4): Fahrzeuge mit Halter, die schon in der Fahrzeugakte stehen, mit einem Klick
+  an simplyDMS schicken (*Admin → Einstellungen → simplyDMS*) – dort wird nur ergänzt, nichts doppelt angelegt.
 
 Ohne diese Einstellung arbeitet die Fahrzeugakte wie bisher allein.
 

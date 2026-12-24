@@ -1,5 +1,7 @@
 # Fahrzeugakte – Downloads
 
+🇩🇪 Deutsch · [🇬🇧 English](README.en.md)
+
 Diagnose- und Reparaturdokumentation pro Fahrzeug für Werkstätten und Autohäuser: Fahrzeuge, Aufträge, Einträge mit
 Fehlercodes, durchgeführten Arbeiten und Teilen, Fotos und Dokumente, Materialbestellliste, Benutzer mit Rollen und Rechten.
 Bedienung im Browser (PC, Tablet, Handy); alle Daten bleiben im Betrieb.
